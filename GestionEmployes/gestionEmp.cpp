@@ -18,7 +18,12 @@ struct SEmploye
 
 int main()
 {
-	cout << "Programme GestionEmployes." << endl;
+	cout << "Programme GestionEmployes." << endl << endl;
 
+	SEmploye emp1 = { "Dupont", "Jean", {5, 9, 2024}, {20, 9, 2024} };
 
+	cout << "Employe : " << emp1.nom << " " << emp1.prenom << endl;
+	cout << "Date d'embauche : " << emp1.dateEmbauche.jour << "/" << emp1.dateEmbauche.mois << "/" << emp1.dateEmbauche.annee << endl;
+	cout << "Date de prise de fonction : " << emp1.datePriseFonction.jour << "/" << emp1.datePriseFonction.mois << "/" << emp1.datePriseFonction.annee << endl;
+ 
 }
