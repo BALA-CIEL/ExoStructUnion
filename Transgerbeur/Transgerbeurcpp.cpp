@@ -63,6 +63,13 @@ int main()
 	tabCasiers[0] = c1;
 	tabCasiers[2] = c2;
 
+	cout << "Taille EEtat : " << sizeof(EEtat) << " octets" << endl;
+	cout << "Taille SPalette : " << sizeof(SPalette) << " octets" << endl;
+	cout << "Taille SRouleau : " << sizeof(SRouleau) << " octets" << endl;
+	cout << "Taille UContenu : " << sizeof(UContenu) << " octets" << endl;
+	cout << "Taille SCasier : " << sizeof(SCasier) << " octets" << endl;
+	cout << "Taille tabCasiers : " << sizeof(tabCasiers) << " octets" << endl;
+
 	return 0;
 
 }
